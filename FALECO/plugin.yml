@@ -1,0 +1,12 @@
+name: FalafelEconomy
+main: me.falafel.economy.Main
+version: 1.0
+api-version: 1.21
+
+commands:
+  bal:
+  pay:
+  baltop:
+  shop:
+  ah:
+  order:
